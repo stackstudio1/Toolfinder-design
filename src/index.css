@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-cream: #FEFCF8;
+  --color-cream-100: #F5F0E8;
+  --color-cream-200: #EDE8DF;
+  --color-stone-border: #DDD6C9;
+  --color-dark-charcoal: #12100E;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FEFCF8;
+  color: #12100E;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark body {
+  background-color: #0A0E17;
+  color: #F8FAFC;
+}
+
+/* ========================================================
+   GLOBAL WEBSITE DARK MODE OVERRIDES & ADAPTATIONS
+   ======================================================== */
+html.dark .bg-\[\#FEFCF8\],
+html.dark .bg-\[\#FDFBF7\] {
+  background-color: #0A0E17 !important;
+}
+
+html.dark .bg-\[\#FAF7F2\],
+html.dark .bg-\[\#FAF6F0\],
+html.dark .bg-\[\#FAF6F0\]\/50,
+html.dark .bg-\[\#FAF6F0\]\/40,
+html.dark .bg-\[\#FAF6F0\]\/15 {
+  background-color: #0F172A !important;
+}
+
+html.dark .bg-\[\#F5F0E8\],
+html.dark .bg-\[\#F5F0E8\]\/90 {
+  background-color: #0F172A !important;
+}
+
+html.dark .bg-\[\#EDE8DF\],
+html.dark .bg-\[\#EFEAE1\],
+html.dark .bg-\[\#EFEAE1\]\/70,
+html.dark .bg-\[\#EAE4D9\] {
+  background-color: #1E293B !important;
+}
+
+html.dark .bg-\[\#E5DFD4\] {
+  background-color: #334155 !important;
+}
+
+html.dark .bg-white {
+  background-color: #111827 !important;
+}
+
+html.dark .text-\[\#12100E\] {
+  color: #F8FAFC !important;
+}
+
+html.dark .text-\[\#665E55\] {
+  color: #94A3B8 !important;
+}
+
+html.dark .text-\[\#8C8275\] {
+  color: #64748B !important;
+}
+
+html.dark .border-\[\#DDD6C9\],
+html.dark .border-\[\#DDD6C9\]\/60,
+html.dark .border-\[\#DDD6C9\]\/80 {
+  border-color: #1E293B !important;
+}
+
+html.dark .border-\[\#EAE4D9\],
+html.dark .border-\[\#EAE4D9\]\/80,
+html.dark .border-\[\#EFEAE1\] {
+  border-color: #1E293B !important;
+}
+
+html.dark .hover\:bg-\[\#EFEAE1\]:hover,
+html.dark .hover\:bg-\[\#F5F0E8\]:hover,
+html.dark .hover\:bg-\[\#EAE4D9\]:hover,
+html.dark .hover\:bg-\[\#FAF6F0\]:hover,
+html.dark .hover\:bg-\[\#FAF6F0\]\/40:hover {
+  background-color: #1E293B !important;
+}
+
+html.dark .hover\:bg-\[\#DDD6C9\]:hover,
+html.dark .hover\:bg-\[\#DDD6C9\]\/60:hover {
+  background-color: #334155 !important;
+}
+
+html.dark .ring-\[\#DDD6C9\] {
+  --tw-ring-color: #334155 !important;
+}
+
+html.dark button.bg-\[\#12100E\]:not(.header-avatar-btn) {
+  background-color: #4F46E5 !important;
+  color: #FFFFFF !important;
+}
+
+html.dark button.bg-\[\#12100E\]:hover:not(.header-avatar-btn) {
+  background-color: #4338CA !important;
+}
+
+/* Dark mode inputs and textareas */
+html.dark input,
+html.dark select,
+html.dark textarea {
+  color-scheme: dark;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748B !important;
+}
+
+.font-serif-heading {
+  font-family: var(--font-serif);
+  font-feature-settings: "liga" 1, "dlig" 1;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F0E8;
+}
+html.dark ::-webkit-scrollbar-track {
+  background: #0B0F17;
+}
+::-webkit-scrollbar-thumb {
+  background: #DDD6C9;
+  border-radius: 9999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C8BFB0;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

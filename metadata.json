@@ -1,0 +1,6 @@
+{
+  "name": "ToolFinder - AI Tools Directory & Matchmaker",
+  "description": "Discover, filter, and compare top AI tools with intelligent AI workflow matching and stack recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
