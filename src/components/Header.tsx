@@ -47,7 +47,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <div className="relative flex h-9 w-9 items-center justify-center rounded-full ring-2 ring-purple-400/50 shadow-sm bg-white overflow-hidden">
               <img
-                src="/assets/aistudio/WhatsApp_Image_2026-11-04_at_9.57.13_PM_798405e1.jpeg"
+                src={`${import.meta.env.BASE_URL}assets/aistudio/WhatsApp_Image_2026-11-04_at_9.57.13_PM_798405e1.jpeg`}
                 alt="MindWash AI Logo"
                 className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-200"
               />
